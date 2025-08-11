@@ -1,0 +1,71 @@
+/* mobile */
+@media screen and (max-width: 480px) {
+  body {
+    background-color: red;
+  }
+  .container-footer,
+  .container-header {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .nav-bar {
+    transform: translateX(-40px);
+  }
+  .container-nav {
+    justify-content: space-between;
+    background-color: #fff;
+  }
+  .logo {
+    flex-grow: 1;
+    text-align: center;
+  }
+  .list {
+    width: 100px;
+    flex-direction: column;
+  }
+  .toggle-mode {
+    align-self: flex-start;
+    margin: 2px 0;
+  }
+}
+
+/* tablette */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  body {
+    background-color: orange;
+  }
+  .container-footer,
+  .container-header {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .logo {
+    width: 100%;
+    text-align: center;
+  }
+  .container-nav {
+    padding: 0;
+  }
+}
+
+/* small desktop */
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+  body {
+    background-color: rgb(104, 199, 251);
+  }
+  .container-footer,
+  .container-header {
+    width: 95%;
+  }
+}
+
+/* large desktop */
+@media screen and (min-width: 1200px) {
+  body {
+    background-color: rgb(0, 255, 0);
+  }
+  .container-footer,
+  .container-header {
+    width: 85%;
+  }
+}
